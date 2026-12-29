@@ -1,0 +1,15 @@
+# Local toolchain (large binaries)
+tool/w64devkit/
+tool/w64devkit*.exe
+
+# Intermediate build & test artifacts
+temp/*.res
+temp/wififence_stage.exe
+temp/make_icon.exe
+temp/selftest.txt
+temp/e2e_test.cfg
+temp/preview_light.png
+temp/preview_dark.png
+
+# Local config files
+*.cfg
